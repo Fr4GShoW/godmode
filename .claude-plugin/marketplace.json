@@ -1,0 +1,21 @@
+{
+  "name": "godmod3",
+  "description": "Marketplace hosting the G0DM0D3 (GODMOD3) Claude Code plugin and its skills.",
+  "owner": {
+    "name": "G0DM0D3 Contributors"
+  },
+  "plugins": [
+    {
+      "name": "godmod3",
+      "source": "./",
+      "description": "Skills for working on the G0DM0D3 open-source framework: dev workflow, REST API, ULTRAPLINIAN multi-model racing, AutoTune sampling, Parseltongue perturbation, STM output normalization, privacy/telemetry, deployment, and research evaluation scripts.",
+      "category": "developer-tools",
+      "tags": [
+        "llm-evaluation",
+        "red-teaming-research",
+        "openrouter",
+        "typescript"
+      ]
+    }
+  ]
+}

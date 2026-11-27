@@ -1,0 +1,23 @@
+{
+  "name": "godmod3",
+  "displayName": "G0DM0D3 Toolkit",
+  "version": "0.1.0",
+  "description": "Claude Code skills for developing, evaluating, and operating the G0DM0D3 (GODMOD3) open-source research framework: local dev, REST API, ULTRAPLINIAN racing, AutoTune, Parseltongue, STM, privacy/telemetry, deployment, and research evals.",
+  "author": {
+    "name": "G0DM0D3 Contributors"
+  },
+  "homepage": "https://godmod3.ai",
+  "repository": "https://github.com/elder-plinius/G0DM0D3",
+  "license": "AGPL-3.0",
+  "keywords": [
+    "g0dm0d3",
+    "godmod3",
+    "ultraplinian",
+    "autotune",
+    "parseltongue",
+    "llm-evaluation",
+    "red-teaming-research",
+    "openrouter"
+  ],
+  "defaultEnabled": true
+}
